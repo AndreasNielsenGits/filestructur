@@ -1,0 +1,24 @@
+{
+  "kagepersoner": [
+    {
+      "name": "tette",
+      "dough": "gulerødskage",
+      "topping": "cream cheese",
+      "slug": "gulerods-mette",
+      "price": 78,
+      "id": "2"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "henning",
+      "password": "ost"
+    },
+    {
+      "id": "2",
+      "username": "lone",
+      "password": "yo"
+    }
+  ]
+}
